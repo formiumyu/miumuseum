@@ -118,10 +118,11 @@ const SPOTS = {
   p238: [0.48, 0.55, 0.18, -1],
   p239: [0.16, 0.14, 0.2, 1],
   p240: [0.45, 0.14, 0.24, 0],
+  p241: [0.52, 0.085, 0.2, 1],
 };
 const WIDE = [1, 1.7, 2.75];
 // small originals start a little wider, so that the first view still has enough detail
-const SOFT = { toki: 1.5, sandrone: 1.4, p173: 1.2, p237: 1.15 };
+const SOFT = { toki: 1.5, sandrone: 1.4, p241: 1.35, p173: 1.2, p237: 1.15 };
 export const TRIPTYCH = { rukia_b: ['rukia_a', 'rukia_b', 'rukia_c'] };
 export const plain = (s) => s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 // the character without the costume: '슈엔 수영복' is 슈엔, '키아나(종언의 율자)' is 키아나
