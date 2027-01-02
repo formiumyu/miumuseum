@@ -95,6 +95,7 @@ export const PHOTOS = {
   p239: ['슈엔', '2026.12.20', 768 / 1024, '니케'],
   p240: ['슈엔 수영복', '2026.12.20', 768 / 1024, '니케'],
   p241: ['산드로네', '2026.12.29', 1365 / 2048, '원신', '@margin41x'],
+  p242: ['카마', '2026.12.31', 1451 / 2048, 'FGO', '@margin41x'],
   camellya: ['카멜리아', '2026.01.04', 682 / 1024, '명조'],
   cinderella: ['신데렐라', '2026.11.29', 768 / 1024, '니케'],
   kaguya: ['카구야 히메', '2026.04.22', 768 / 1024, '작혼'],
@@ -105,7 +106,7 @@ export const PHOTOS = {
 };
 // Every photo of the year, in the order it was posted
 export const Y2025 = 'p100 liberta p102 p103 p104 p105 p106 p107 p108 p113 p114 p115 elysia toki p118 kiana p120 p121 p122 p125 p127 p128 p129 p130 p131 arcana p133 p134 p138 p137 p140 p142 p143 p144 p145 p146 p147 p148 p149 p150 avalon citlali p153 p156 mona p158 haruna p160'.split(' ');
-export const Y2026 = 'camellya p161 p162 p163 p164 p165 goldcheese p167 escoffier p172 p173 p174 p175 p176 p178 p179 jincheon p181 p182 p185 kaguya p188 p189 p190 p191 p192 p193 lacrimosa p195 castoria p197 p198 p200 jincheon2 p202 p203 p204 virtuosa homura linnea p208 rukia_wide p211 p212 p213 p214 orihime rukia_a rukia_b rukia_c p219 sandrone p220 p221 laplace p223 p224 p226 p227 p228 p229 cinderella p230 p237 p231 p232 p233 p234 p238 p239 p240 p241'.split(' ');
+export const Y2026 = 'camellya p161 p162 p163 p164 p165 goldcheese p167 escoffier p172 p173 p174 p175 p176 p178 p179 jincheon p181 p182 p185 kaguya p188 p189 p190 p191 p192 p193 lacrimosa p195 castoria p197 p198 p200 jincheon2 p202 p203 p204 virtuosa homura linnea p208 rukia_wide p211 p212 p213 p214 orihime rukia_a rukia_b rukia_c p219 sandrone p220 p221 laplace p223 p224 p226 p227 p228 p229 cinderella p230 p237 p231 p232 p233 p234 p238 p239 p240 p241 p242'.split(' ');
 // ---- upstairs, 2027. A photo hangs in the bay of the month it was worn: add it to PHOTOS and its name here, in date order
 export const Y2027 = [];
 export const LEAD2027 = ''; // one main photo for the wall that says 2027
